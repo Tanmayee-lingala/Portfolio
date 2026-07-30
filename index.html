@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jordan Lee — Portfolio</title>
+  <meta name="description" content="Portfolio and learning log of Jordan Lee, an aspiring IT professional." />
+
+  <!-- Fonts: a monospace face for headings (nods to code), a clean sans for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__logo">jordan<span class="accent">.</span>lee</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links" id="navLinks">
+        <a href="#about">about</a>
+        <a href="#skills">skills</a>
+        <a href="#projects">projects</a>
+        <a href="#log">log</a>
+        <a href="#contact">contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero__grid" aria-hidden="true"></div>
+    <div class="hero__content">
+      <p class="eyebrow">// status: learning in public</p>
+      <h1 class="hero__title">
+        Hi, I'm <span class="accent">Jordan</span>.<br />
+        I'm building my way into IT<br />
+        — <span class="typed" id="typedText"></span><span class="cursor">|</span>
+      </h1>
+      <p class="hero__sub">
+        This site is my first real project. No templates, no shortcuts —
+        I wrote every line of it myself while learning HTML, CSS, and JavaScript.
+      </p>
+      <div class="hero__actions">
+        <a href="#projects" class="btn btn--primary">See my projects</a>
+        <a href="#contact" class="btn btn--ghost">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <h2 class="section__title"><span class="tag">about</span> Where I'm starting from</h2>
+    <div class="about__content">
+      <p>
+        I'm new to IT — genuinely new. A few weeks ago I didn't know the difference
+        between HTML and CSS. I'm sharing that openly because I think it matters:
+        this portfolio isn't proof that I already know everything. It's proof that
+        I can learn, ship, and keep going.
+      </p>
+      <p>
+        My goal is an internship or entry-level role where I can keep growing fast,
+        surrounded by people who'll teach me. I'm methodical, I ask a lot of questions,
+        and I finish what I start — this site being exhibit A.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section section--alt" id="skills">
+    <h2 class="section__title"><span class="tag">skills</span> What I'm learning</h2>
+    <div class="skills__grid">
+      <div class="skill-card">
+        <h3>HTML</h3>
+        <div class="skill-bar"><div class="skill-bar__fill" style="width: 70%"></div></div>
+        <p>Structuring pages, semantic tags, forms.</p>
+      </div>
+      <div class="skill-card">
+        <h3>CSS</h3>
+        <div class="skill-bar"><div class="skill-bar__fill" style="width: 55%"></div></div>
+        <p>Layout, responsive design, basic animation.</p>
+      </div>
+      <div class="skill-card">
+        <h3>JavaScript</h3>
+        <div class="skill-bar"><div class="skill-bar__fill" style="width: 35%"></div></div>
+        <p>Interactivity, DOM basics, small scripts like this page's menu.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Git &amp; GitHub</h3>
+        <div class="skill-bar"><div class="skill-bar__fill" style="width: 40%"></div></div>
+        <p>Version control, committing, publishing this site.</p>
+      </div>
+    </div>
+    <p class="skills__note">Bars are honest estimates, not a resume exaggeration — I update them as I improve.</p>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section" id="projects">
+    <h2 class="section__title"><span class="tag">projects</span> What I've built</h2>
+    <div class="projects__grid">
+
+      <article class="project-card project-card--featured">
+        <div class="project-card__meta">
+          <span class="badge badge--live">live</span>
+          <span class="project-card__index">01</span>
+        </div>
+        <h3>This Portfolio Site</h3>
+        <p>
+          A hand-coded personal site built from scratch with HTML, CSS, and
+          vanilla JavaScript. No frameworks, no page builders — I wanted to
+          understand every piece before relying on tools that hide it.
+        </p>
+        <div class="project-card__tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+        <div class="project-card__links">
+          <a href="#" onclick="return false;">View code (add your GitHub repo link)</a>
+        </div>
+      </article>
+
+      <article class="project-card project-card--placeholder">
+        <div class="project-card__meta">
+          <span class="badge badge--next">next up</span>
+          <span class="project-card__index">02</span>
+        </div>
+        <h3>Your Next Project</h3>
+        <p>
+          Ideas: a to-do list app, a simple calculator, or a small tool that
+          solves a problem you personally have. Replace this card once it's built.
+        </p>
+        <div class="project-card__tags">
+          <span>Coming soon</span>
+        </div>
+      </article>
+
+      <article class="project-card project-card--placeholder">
+        <div class="project-card__meta">
+          <span class="badge badge--next">idea</span>
+          <span class="project-card__index">03</span>
+        </div>
+        <h3>Project Idea Slot</h3>
+        <p>
+          Keep this slot open. Recruiters like seeing 3+ projects that show
+          range — try mixing a website, a small app, and a data or automation task.
+        </p>
+        <div class="project-card__tags">
+          <span>Coming soon</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ LEARNING LOG (signature element) ============ -->
+  <section class="section section--alt" id="log">
+    <h2 class="section__title"><span class="tag">log</span> My learning log</h2>
+    <p class="log__intro">Styled like a Git commit history — because that's genuinely how I'm tracking progress.</p>
+    <div class="terminal">
+      <div class="terminal__bar">
+        <span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span>
+        <span class="terminal__title">jordan@learning: ~/portfolio (git log --oneline)</span>
+      </div>
+      <pre class="terminal__body"><code
+><span class="hash">a1c9e2f</span> day 1  — set up editor, learned what HTML tags actually do
+<span class="hash">3fb08d1</span> day 3  — first CSS layout, broke it, fixed it, learned flexbox
+<span class="hash">7e21aa4</span> day 6  — added JavaScript, made the nav menu actually work
+<span class="hash">c48f0b2</span> day 8  — learned Git, made my first commit and push
+<span class="hash">f90d3e7</span> day 10 — deployed this site live with GitHub Pages
+<span class="hash">HEAD -></span> <span class="branch">main</span> — currently learning: <span class="cursor">_</span></code></pre>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact" id="contact">
+    <h2 class="section__title"><span class="tag">contact</span> Let's talk</h2>
+    <p>
+      Open to internships, entry-level roles, and honestly — advice from anyone
+      who's been where I'm trying to go.
+    </p>
+    <div class="contact__links">
+      <a href="mailto:lingalatanmayee@gmail.com">lingalatanmayee@gmail.com</a>
+      <a href="#" onclick="return false;">LinkedIn (www.linkedin.com/in/tanmaye-l-85b8a0190)</a>
+      <a href="#" onclick="return false;">GitHub (https://github.com/)</a>
+      
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Built by Jordan Lee — every line hand-written while learning. Last updated <span id="year"></span>.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
